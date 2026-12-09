@@ -1,5 +1,5 @@
 /*
- * DATE: 09/12/2026
+ * DATE: 07/12/2026
  *
  * PROBLEM LINK: https://leetcode.com/problems/array-partition/description/
  * PROBLEM STATEMENT: Given an integer array nums of 2n integers, group these integers into n pairs (a1, b1), (a2, b2), ..., (an, bn) such that the sum of min(ai, bi) for all i is maximized. Return the maximized sum.
